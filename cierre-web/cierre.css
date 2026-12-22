@@ -1,0 +1,50 @@
+:root {
+  color-scheme: light;
+  --papel: #f5f3ed;
+  --texto: #18241e;
+  --secundario: #4a5750;
+  --linea: #086344;
+  --borde: #c5cec6;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--papel);
+  color: var(--texto);
+  font: 1.075rem/1.56 "Avenir Next", "Segoe UI", sans-serif;
+}
+.aviso { width: min(100% - 3rem, 42rem); margin: 0 auto; padding: clamp(2rem, 6vw, 5rem) 0 2rem; }
+.marca { display: flex; gap: .65rem; align-items: center; font-size: 1.3rem; font-weight: 750; }
+.recorrido {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: min(100%, 14rem);
+  height: 1.5rem;
+  margin: 2rem 0 1.2rem;
+}
+.recorrido::before {
+  content: "";
+  position: absolute;
+  inset: 50% 0 auto;
+  height: .22rem;
+  transform: translateY(-50%);
+  background: var(--linea);
+}
+.recorrido span {
+  position: relative;
+  width: .85rem;
+  height: .85rem;
+  border: .18rem solid var(--linea);
+  border-radius: 50%;
+  background: var(--papel);
+}
+.recorrido span:last-child { width: 1.35rem; height: 1.35rem; box-shadow: inset 0 0 0 .20rem var(--papel); background: var(--linea); }
+h1 { margin: 0 0 1.25rem; max-width: 14ch; font-size: clamp(2.45rem, 8vw, 4.6rem); line-height: 1.02; letter-spacing: -.047em; font-weight: 760; }
+p { margin: .8rem 0; max-width: 57ch; color: var(--secundario); }
+a { color: var(--linea); text-underline-offset: .17em; }
+a:focus-visible { outline: .15rem solid var(--linea); outline-offset: .3rem; }
+.accion { display: inline-flex; align-items: center; gap: .8rem; margin-top: 1rem; padding: .7rem 1rem; min-height: 44px; border-radius: .45rem; background: var(--linea); color: #fff; font-weight: 650; text-decoration: none; }
+.accion:hover { background: #064b35; }
+footer { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; margin-top: 2.4rem; padding-top: 1rem; border-top: 1px solid var(--borde); color: var(--secundario); font-size: .875rem; }

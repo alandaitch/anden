@@ -1,88 +1,25 @@
 # Andén
 
-**El transporte cercano, explicado simple.**
+Andén fue una prueba de concepto de Alan Daitch para consultar colectivos, trenes, subtes y bicicletas públicas en una sola interfaz. El servicio en vivo cerró el 22 de diciembre de 2026. Este repositorio queda abierto para que puedas continuarlo, mejorarlo o pedirle a tu agente de IA que trabaje con vos.
 
-[Abrir Andén][app] · [Reportar un error][bug] ·
-[Proponer una mejora][suggestion] · [Conversar][discussions]
+![Ícono de Andén](docs/icon.png)
 
-Andén reúne información útil del transporte público del AMBA.
+## Qué incluye
 
-La aplicación prioriza opciones cercanas y tiempos relevantes.
+- [Web y PWA](web/), con catálogos, mapas, interfaz en tres idiomas, funciones para consultas y adaptadores de fuentes.
+- [iOS](Anden/), [código compartido](Shared/) y [widget](Widget/), con SwiftUI y WebKit.
+- [Android](android/), con la app que abre la PWA y el widget nativo.
+- [Pantalla de cierre](cierre-web/), una versión estática desplegable por separado.
 
-Incluye colectivos, trenes, subtes y estaciones EcoBici.
+## Levantar tu propia copia
 
-Los datos pueden ser en vivo o programados.
+1. Usá Node.js 24. Corré `npm ci`, `npm run build` y `npm test`.
+2. Para probar la web con sus rutas y funciones, corré `npx vercel dev --cwd web`. Usá un proyecto de desarrollo de tu cuenta. Abrí la URL local que indique la CLI.
+3. Configurá tus propias credenciales de proveedores en el servidor. El proxy de Buenos Aires usa `BA_CLIENT_ID` y `BA_CLIENT_SECRET`. Los adaptadores de OneBusAway pueden usar `OBA_API_KEY`. Las tareas periódicas se pueden programar por separado con un `CRON_SECRET` propio.
+4. En iOS, ejecutá `xcodegen generate`, abrí el proyecto y configurá tu dominio, bundle ID, App Group y firma. En Android, usá JDK 17 y Android SDK 36, configurá tu dominio y regenerá Digital Asset Links con tu paquete y certificado. Los identificadores originales sirven como referencia de qué reemplazar.
 
-Andén identifica esa diferencia cuando la fuente lo permite.
+La copia funciona sin conectar tus instalaciones al servicio de analítica original. Los endpoints de transporte que requieren autenticación autorizada de un proveedor pueden quedar sin datos hasta que configures una integración propia. Los catálogos y horarios incluidos son una foto del prototipo. Revisá las condiciones de cada fuente y confirmá horarios y alertas con el prestador antes de distribuir tu versión.
 
-## Cómo participar
+## Licencia
 
-No necesitás saber programar.
-
-- Si algo funciona mal, [reportá un error][bug].
-- Si falta una línea, [reportá el transporte faltante][missing].
-- Si un dato es incorrecto, [reportá el problema][data].
-- Si tenés una idea, [proponé una mejora][suggestion].
-- Si querés explorarla, [abrí una conversación][discussions].
-- Si encontraste una vulnerabilidad, [reportala en privado][security].
-
-Una referencia pública facilita muchísimo la revisión.
-
-Puede ser una estación, parada, línea o enlace oficial.
-
-No publiques domicilios, coordenadas personales, credenciales ni datos privados.
-
-Encontrá ejemplos y criterios en [Cómo participar](CONTRIBUTING.md).
-
-## Qué contiene este repositorio
-
-Este repositorio funciona como espacio comunitario y documental.
-
-La participación pública está dirigida exclusivamente a personas.
-
-Acá se reciben reportes, propuestas y mejoras documentales humanas.
-
-También publica referencias técnicas realmente públicas.
-
-- [Portal documental](docs/README.md)
-- [Fuentes y APIs públicas](docs/FUENTES.md)
-- [Estado y limitaciones](docs/ESTADO-Y-LIMITACIONES.md)
-- [Datos en vivo y programados](docs/DATOS-EN-VIVO.md)
-- [Contratos públicos](docs/CONTRATOS-PUBLICOS.md)
-- [Consultas públicas seguras](docs/CONSULTAS-SEGURAS.md)
-- [Atribuciones y licencias](docs/ATRIBUCIONES.md)
-
-El código productivo de Andén no se distribuye actualmente.
-
-Los pull requests pueden mejorar documentación, contratos y ejemplos públicos.
-
-No publicamos arquitectura, claves, proxies ni procesos internos.
-
-Tampoco publicamos SEO interno, automatizaciones ni know-how productivo.
-
-Tampoco ofrecemos una API pública propia.
-
-## Información importante
-
-Andén es un proyecto independiente y sin garantías.
-
-La cobertura depende de fuentes externas y operadores oficiales.
-
-Verificá siempre la información crítica con el operador correspondiente.
-
-Consultá también:
-
-- [Soporte y reportes](SUPPORT.md)
-- [Roadmap público](ROADMAP.md)
-- [Política de seguridad](SECURITY.md)
-- [Código de conducta](CODE_OF_CONDUCT.md)
-
-© 2026 Alan Daitch. Todos los derechos reservados.
-
-[app]: https://anden.app
-[bug]: https://github.com/alandaitch/anden/issues/new?template=bug.yml
-[data]: https://github.com/alandaitch/anden/issues/new?template=data.yml
-[discussions]: https://github.com/alandaitch/anden/discussions
-[missing]: https://github.com/alandaitch/anden/issues/new?template=missing-service.yml
-[security]: https://github.com/alandaitch/anden/security/advisories/new
-[suggestion]: https://github.com/alandaitch/anden/issues/new?template=suggestion.yml
+Código bajo [licencia MIT](LICENSE). Los datos, marcas y recursos de terceros conservan sus propios términos. Usá un nombre y una firma propios si distribuís una nueva app.

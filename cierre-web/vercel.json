@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "routes": [
+    { "src": "^/(?:sw\\.js|manifest\\.webmanifest|index\\.html)?$", "headers": { "Cache-Control": "no-cache, must-revalidate" }, "continue": true },
+    { "src": "^/api(?:/.*)?$", "dest": "/cerrado.json", "status": 410, "headers": { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "public, max-age=300" } },
+    { "src": "^/(?:en|pt)/privacy\\.html$", "dest": "/privacy.html" },
+    { "handle": "filesystem" },
+    { "src": "^/.*$", "dest": "/index.html" }
+  ]
+}

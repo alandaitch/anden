@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="anden_background">#F8F9FB</color>
+    <color name="anden_brand">#242C4F</color>
+    <color name="anden_text">#141824</color>
+    <color name="anden_muted">#657085</color>
+    <color name="anden_live">#087F5B</color>
+    <color name="anden_divider">#DCE1EA</color>
+    <color name="anden_widget_background">#FFFFFFFF</color>
+    <color name="ic_launcher_background">#F8F9FB</color>
+</resources>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#242C4F" />
+  <title>Andén — live transport in Buenos Aires</title>
+  <meta name="description" content="Live train, subway, bus, and EcoBici information across Greater Buenos Aires." />
+  <link rel="canonical" href="https://anden.app/en/" />
+  <link rel="alternate" hreflang="es-AR" href="https://anden.app/" />
+  <link rel="alternate" hreflang="en" href="https://anden.app/en/" />
+  <link rel="alternate" hreflang="pt-BR" href="https://anden.app/pt/" />
+  <link rel="alternate" hreflang="x-default" href="https://anden.app/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Andén" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_AR" />
+  <meta property="og:locale:alternate" content="pt_BR" />
+  <meta property="og:title" content="Andén — live transport in Buenos Aires" />
+  <meta property="og:description" content="Live train, subway, bus, and EcoBici information across Greater Buenos Aires." />
+  <meta property="og:url" content="https://anden.app/en/" />
+  <meta property="og:image" content="https://anden.app/icon-512.png" />
+  <meta property="og:image:alt" content="Andén app icon" />
+  <meta property="al:android:url" content="https://anden.app/en/" />
+  <meta property="al:android:package" content="com.alandaitch.anden" />
+  <meta property="al:android:app_name" content="Andén" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Andén — live transport in Buenos Aires" />
+  <meta name="twitter:description" content="Live train, subway, bus, and EcoBici information across Greater Buenos Aires." />
+  <meta name="twitter:image" content="https://anden.app/icon-512.png" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Andén","url":"https://anden.app/en/"},{"@type":"MobileApplication","name":"Andén","operatingSystem":"Android","applicationCategory":"TravelApplication","url":"https://anden.app/en/","installUrl":"https://play.google.com/store/apps/details?id=com.alandaitch.anden"}]}</script>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="icon" href="/favicon-16.png" sizes="16x16" type="image/png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <link rel="manifest" href="/manifest-en.webmanifest" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Andén" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <script src="/assets/analytics.8150d299.js"></script>
+  <link rel="stylesheet" href="/vendor/leaflet-1.9.4/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <link rel="stylesheet" href="/vendor/leaflet-rotate-0.2.3/leaflet-rotate.css" integrity="sha384-QEoMHPD77ijSHnAVHLNNJ6MvyKV4PDJWHyONFF5bl2nAiVdfQ3x+L0Aucl8CaY37" crossorigin="" />
+  <link rel="stylesheet" href="/assets/styles.4a0fd92a.css" />
+  <link rel="stylesheet" href="/assets/tile-guard.9cd2bc03.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <button id="backBtn" class="iconbtn hidden" type="button" aria-label="Back">‹</button>
+      <div class="brand"><img class="brand-mark" src="/logo-mark.svg" alt="" aria-hidden="true" /><h1 class="brand-name">Andén</h1><span class="brand-tag">web</span></div>
+      <span class="topbar-spacer"></span>
+      <button id="routePlannerBtn" class="route-planner-btn" type="button" aria-label="Directions" title="Directions"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2.5"/><path d="M8.5 18H13a5 5 0 0 0 5-5V8"/><path d="m15 10 3-3 3 3"/><circle cx="6" cy="6" r="2.5"/><path d="M6 8.5V15"/></svg></button>
+      <button id="settingsBtn" class="settings-btn" type="button" aria-label="Open Nearby settings" title="Nearby settings"><span aria-hidden="true">⚙</span><span class="settings-btn-label">Settings</span></button>
+      <nav class="topnav" aria-label="Desktop primary navigation">
+        <button class="tab" type="button" data-view="cerca">Nearby</button><button class="tab" type="button" data-view="favoritos">Favorites</button><button class="tab" type="button" data-view="mapa">Map</button><button class="tab" type="button" data-view="promos">Deals</button>
+      </nav>
+    </header>
+    <aside id="subteAdvisoryHost" class="subte-advisory-host" aria-live="polite" hidden></aside>
+    <main id="view"></main>
+    <button id="scrollTopBtn" class="scroll-top" type="button" aria-label="Back to top" title="Back to top" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6" /></svg>
+    </button>
+    <nav class="tabbar" aria-label="Primary navigation">
+      <button class="tab" type="button" data-view="cerca"><span class="tab-ico" data-ico="near"></span><span>Nearby</span></button>
+      <button class="tab" type="button" data-view="favoritos"><span class="tab-ico" data-ico="star"></span><span>Favorites</span></button>
+      <button class="tab" type="button" data-view="mapa"><span class="tab-ico" data-ico="map"></span><span>Map</span></button>
+      <button class="tab" type="button" data-view="promos"><span class="tab-ico" data-ico="promos"></span><span>Deals</span></button>
+    </nav>
+  </div>
+  <noscript><div class="noscript-guide"><h2>Buenos Aires transport</h2><p>Browse <a href="/en/lines/">lines, stations, and branches</a>.</p></div></noscript>
+  <script src="/assets/i18n.3697b246.js"></script>
+  <script src="/vendor/leaflet-1.9.4/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="/vendor/leaflet-rotate-0.2.3/leaflet-rotate.umd.min.js" integrity="sha384-aAuQmIbpDVGfPzFaoX7TnIl0HaM9ykaudDU6gKXDWc3SfsEzrRT5tGs7L41+W76h" crossorigin=""></script>
+  <script src="/assets/tile-guard.dd7a8657.js"></script>
+  <script src="/assets/address-normalizer.e8440be7.js"></script>
+  <script src="/assets/transport-destinations.761a1f52.js"></script>
+  <script src="/assets/bus-route-aliases.0e7b4bbb.js"></script>
+  <script src="/assets/bus-line-designs.313f72a9.js"></script>
+  <script src="/assets/transport-data-status.75343bad.js"></script>
+  <script src="/assets/app.f52e9c0c.js"></script>
+</body>
+</html>

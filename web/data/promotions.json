@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 2,
+  "verifiedAt": "2026-08-25",
+  "auditedSources": [
+    {
+      "id": "uala",
+      "brand": "Ualá",
+      "officialUrl": "https://www.uala.com.ar/promociones/colectivos",
+      "checkedAt": "2026-08-25",
+      "result": "published",
+      "promotionIds": ["uala-colectivos"]
+    },
+    {
+      "id": "naranjax",
+      "brand": "Naranja X",
+      "officialUrl": "https://www.naranjax.com/pagar-transporte",
+      "checkedAt": "2026-08-25",
+      "result": "published",
+      "promotionIds": ["naranja-x-transporte"]
+    },
+    {
+      "id": "macro-modo",
+      "brand": "Macro con MODO",
+      "officialUrl": "https://www.modo.com.ar/promos-banco/20-transportevqr-macro-jun26",
+      "checkedAt": "2026-08-25",
+      "result": "published",
+      "promotionIds": ["macro-modo-transporte"]
+    },
+    {
+      "id": "galicia-modo",
+      "brand": "Galicia con MODO",
+      "officialUrl": "https://www.modo.com.ar/promos-banco/transportevqr-jun26",
+      "checkedAt": "2026-08-25",
+      "result": "published",
+      "promotionIds": ["galicia-modo-invitados"]
+    },
+    {
+      "id": "mercadopago",
+      "brand": "Mercado Pago",
+      "officialUrl": "https://www.mercadopago.com.ar/c/promociones",
+      "checkedAt": "2026-08-25",
+      "result": "no-verifiable-active-public-transport-benefit",
+      "promotionIds": []
+    }
+  ],
+  "promotions": [
+    {
+      "id": "uala-colectivos",
+      "brand": "uala",
+      "discount": "50%",
+      "scope": "national",
+      "startsAt": "2026-08-17T00:00:00-03:00",
+      "endsAt": "2026-09-30T23:59:59-03:00",
+      "mayEndEarly": false,
+      "source": "https://www.uala.com.ar/promociones/colectivos",
+      "sourceTitle": "Colectivos - Promociones Ualá",
+      "sourceVerifiedAt": "2026-08-25",
+      "evidence": {
+        "discount": "50% de reintegro por viaje.",
+        "validity": "Del 17 de agosto al 30 de septiembre de 2026.",
+        "cap": "$15.000 mensuales por número de tarjeta.",
+        "eligibility": "Mastercard Ualá mediante NFC en transportes adheridos nacionales."
+      },
+      "copy": {
+        "es": {
+          "title": "Colectivos pagando con NFC",
+          "cap": "$15.000 por mes y tarjeta",
+          "condition": "Mastercard Ualá desde una billetera compatible."
+        },
+        "en": {
+          "title": "Buses paid by NFC",
+          "cap": "$15,000 per month and card",
+          "condition": "Ualá Mastercard through a compatible mobile wallet."
+        },
+        "pt": {
+          "title": "Ônibus pagos por NFC",
+          "cap": "$15.000 por mês e cartão",
+          "condition": "Mastercard Ualá em uma carteira digital compatível."
+        }
+      }
+    },
+    {
+      "id": "naranja-x-transporte",
+      "brand": "naranjax",
+      "discount": "50%",
+      "scope": "national",
+      "startsAt": "2026-08-01T00:00:00-03:00",
+      "endsAt": "2026-08-31T23:59:59-03:00",
+      "mayEndEarly": true,
+      "source": "https://www.naranjax.com/pagar-transporte",
+      "sourceTitle": "Ahorrá en transporte - Naranja X",
+      "sourceVerifiedAt": "2026-08-25",
+      "evidence": {
+        "discount": "50% de reintegro en subte, colectivos y peajes.",
+        "validity": "Del 1 al 31 de agosto de 2026.",
+        "cap": "$5.000 mensuales por medio de pago.",
+        "eligibility": "Visa Naranja X por NFC; QR adicional disponible para subte."
+      },
+      "copy": {
+        "es": {
+          "title": "Colectivos y subte con NFC",
+          "cap": "$5.000 por mes y medio de pago",
+          "condition": "Visa Naranja X débito o crédito. Subte también acepta QR."
+        },
+        "en": {
+          "title": "Buses and subway by NFC",
+          "cap": "$5,000 monthly per payment method",
+          "condition": "Naranja X Visa debit or credit. Subway also accepts QR."
+        },
+        "pt": {
+          "title": "Ônibus e metrô por NFC",
+          "cap": "$5.000 mensais por meio de pagamento",
+          "condition": "Visa Naranja X débito ou crédito. O metrô também aceita QR."
+        }
+      }
+    },
+    {
+      "id": "macro-modo-transporte",
+      "brand": "macro",
+      "discount": "20%",
+      "scope": "national",
+      "startsAt": "2026-07-01T00:00:00-03:00",
+      "endsAt": "2026-12-31T23:59:59-03:00",
+      "mayEndEarly": false,
+      "source": "https://www.modo.com.ar/promos-banco/20-transportevqr-macro-jun26",
+      "sourceAliases": [
+        "https://www.modo.com.ar/promos/20-transportevqr-macro-jun26"
+      ],
+      "sourceTitle": "20% en transporte - Macro con MODO",
+      "sourceVerifiedAt": "2026-08-25",
+      "evidence": {
+        "discount": "20% de ahorro en colectivos y subtes adheridos.",
+        "validity": "Del 1 de julio al 31 de diciembre de 2026.",
+        "cap": "$10.000 mensuales por usuario.",
+        "eligibility": "Dinero en cuenta Macro y saldo mínimo de $1.200."
+      },
+      "copy": {
+        "es": {
+          "title": "Colectivos y subte con QR",
+          "cap": "$10.000 por usuario y mes",
+          "condition": "Dinero en cuenta Macro. Requiere saldo mínimo de $1.200."
+        },
+        "en": {
+          "title": "Buses and subway by QR",
+          "cap": "$10,000 per user and month",
+          "condition": "Money in a Macro account. Requires a $1,200 minimum balance."
+        },
+        "pt": {
+          "title": "Ônibus e metrô por QR",
+          "cap": "$10.000 por usuário e mês",
+          "condition": "Dinheiro em conta Macro. Exige saldo mínimo de $1.200."
+        }
+      }
+    },
+    {
+      "id": "galicia-modo-invitados",
+      "brand": "galicia",
+      "discount": "50%",
+      "scope": "other-regions",
+      "startsAt": "2026-06-22T00:00:00-03:00",
+      "endsAt": "2026-08-31T23:59:59-03:00",
+      "mayEndEarly": true,
+      "source": "https://www.modo.com.ar/promos-banco/transportevqr-jun26",
+      "sourceAliases": [
+        "https://www.modo.com.ar/promos/transportevqr-jun26"
+      ],
+      "sourceTitle": "50% en transporte - MODO y bancos adheridos",
+      "sourceVerifiedAt": "2026-08-25",
+      "evidence": {
+        "discount": "50% de reintegro en colectivos adheridos.",
+        "validity": "Del 22 de junio al 31 de agosto de 2026.",
+        "cap": "$8.000 por banco y promoción.",
+        "eligibility": "Sólo personas invitadas; Galicia figura entre los bancos adheridos."
+      },
+      "copy": {
+        "es": {
+          "title": "Colectivos con QR para invitados",
+          "cap": "$8.000 por banco y promoción",
+          "condition": "Galicia participa. Sólo invitados y fuera del AMBA."
+        },
+        "en": {
+          "title": "Bus QR discount for invited users",
+          "cap": "$8,000 per bank and promotion",
+          "condition": "Galicia participates. Invited users only, outside Greater Buenos Aires."
+        },
+        "pt": {
+          "title": "Ônibus por QR para convidados",
+          "cap": "$8.000 por banco e promoção",
+          "condition": "O Galicia participa. Somente convidados, fora da Grande Buenos Aires."
+        }
+      }
+    }
+  ]
+}

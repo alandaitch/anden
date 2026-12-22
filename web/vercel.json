@@ -1,0 +1,285 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- . ../package.json ../package-lock.json",
+  "regions": [
+    "iad1"
+  ],
+  "buildCommand": "node scripts/generate-seo-pages.mjs && node scripts/refresh-asset-aliases.mjs",
+  "outputDirectory": ".",
+  "redirects": [
+    {
+      "source": "/android",
+      "destination": "https://play.google.com/store/apps/details?id=com.alandaitch.anden",
+      "permanent": true
+    },
+    {
+      "source": "/android/",
+      "destination": "https://play.google.com/store/apps/details?id=com.alandaitch.anden",
+      "permanent": true
+    },
+    {
+      "source": "/google-play",
+      "destination": "https://play.google.com/store/apps/details?id=com.alandaitch.anden",
+      "permanent": true
+    },
+    {
+      "source": "/google-play/",
+      "destination": "https://play.google.com/store/apps/details?id=com.alandaitch.anden",
+      "permanent": true
+    },
+    {
+      "source": "/play",
+      "destination": "https://play.google.com/store/apps/details?id=com.alandaitch.anden",
+      "permanent": true
+    },
+    {
+      "source": "/play/",
+      "destination": "https://play.google.com/store/apps/details?id=com.alandaitch.anden",
+      "permanent": true
+    },
+    {
+      "source": "/play-store",
+      "destination": "https://play.google.com/store/apps/details?id=com.alandaitch.anden",
+      "permanent": true
+    },
+    {
+      "source": "/play-store/",
+      "destination": "https://play.google.com/store/apps/details?id=com.alandaitch.anden",
+      "permanent": true
+    },
+    {
+      "source": "/download",
+      "destination": "https://play.google.com/store/apps/details?id=com.alandaitch.anden",
+      "permanent": true
+    },
+    {
+      "source": "/download/",
+      "destination": "https://play.google.com/store/apps/details?id=com.alandaitch.anden",
+      "permanent": true
+    },
+    {
+      "source": "/download/android",
+      "destination": "https://play.google.com/store/apps/details?id=com.alandaitch.anden",
+      "permanent": true
+    },
+    {
+      "source": "/download/android/",
+      "destination": "https://play.google.com/store/apps/details?id=com.alandaitch.anden",
+      "permanent": true
+    },
+    {
+      "source": "/descargar",
+      "destination": "https://play.google.com/store/apps/details?id=com.alandaitch.anden",
+      "permanent": true
+    },
+    {
+      "source": "/descargar/",
+      "destination": "https://play.google.com/store/apps/details?id=com.alandaitch.anden",
+      "permanent": true
+    },
+    {
+      "source": "/descargar/android",
+      "destination": "https://play.google.com/store/apps/details?id=com.alandaitch.anden",
+      "permanent": true
+    },
+    {
+      "source": "/descargar/android/",
+      "destination": "https://play.google.com/store/apps/details?id=com.alandaitch.anden",
+      "permanent": true
+    },
+    {
+      "source": "/app",
+      "destination": "https://play.google.com/store/apps/details?id=com.alandaitch.anden",
+      "permanent": true
+    },
+    {
+      "source": "/app/",
+      "destination": "https://play.google.com/store/apps/details?id=com.alandaitch.anden",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "anden.vercel.app"
+        }
+      ],
+      "destination": "https://anden.app/$1",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/assets/analytics.8150d299.js",
+      "destination": "/analytics.js"
+    },
+    {
+      "source": "/assets/app.f52e9c0c.js",
+      "destination": "/app.js"
+    },
+    {
+      "source": "/assets/i18n.3697b246.js",
+      "destination": "/i18n.js"
+    },
+    {
+      "source": "/assets/privacy.c15cfff9.js",
+      "destination": "/privacy.js"
+    },
+    {
+      "source": "/assets/styles.4a0fd92a.css",
+      "destination": "/styles.css"
+    },
+    {
+      "source": "/assets/transport-destinations.761a1f52.js",
+      "destination": "/transport-destinations.js"
+    },
+    {
+      "source": "/assets/tile-guard.dd7a8657.js",
+      "destination": "/tile-guard.js"
+    },
+    {
+      "source": "/assets/tile-guard.9cd2bc03.css",
+      "destination": "/tile-guard.css"
+    },
+    {
+      "source": "/assets/address-normalizer.e8440be7.js",
+      "destination": "/address-normalizer.js"
+    },
+    {
+      "source": "/assets/bus-route-aliases.0e7b4bbb.js",
+      "destination": "/bus-route-aliases.js"
+    },
+    {
+      "source": "/assets/bus-line-designs.313f72a9.js",
+      "destination": "/bus-line-designs.js"
+    },
+    {
+      "source": "/assets/transport-data-status.75343bad.js",
+      "destination": "/transport-data-status.js"
+    }
+  ],
+  "functions": {
+    "api/rosario.js": {
+      "regions": [
+        "gru1"
+      ]
+    },
+    "api/puerto-madryn.js": {
+      "regions": [
+        "gru1"
+      ]
+    },
+    "api/routes.js": {
+      "maxDuration": 30
+    },
+    "api/bus-vehicles.js": {
+      "maxDuration": 20
+    },
+    "api/cron/refresh-urquiza.js": {
+      "includeFiles": "node_modules/pdfjs-dist/legacy/build/pdf.worker.mjs"
+    },
+    "api/cron/check-bus-realtime.js": {
+      "maxDuration": 30
+    },
+    "api/cron/refresh-subte-status.js": {
+      "maxDuration": 15
+    },
+    "api/cron/refresh-subte-advisories.js": {
+      "maxDuration": 30
+    }
+  },
+  "headers": [
+    {
+      "source": "/.well-known/assetlinks.json",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'none'; script-src 'self' https://unpkg.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://unpkg.com; img-src 'self' data: blob: https://unpkg.com https://tile.openstreetmap.org https://wms.ign.gob.ar https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; connect-src 'self' https://api-servicios.sofse.gob.ar https://buenosaires.publicbikesystem.net https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://www.google.com; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin-allow-popups"
+        },
+        {
+          "key": "Cross-Origin-Resource-Policy",
+          "value": "same-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "accelerometer=(self), camera=(self), display-capture=(), geolocation=(self), gyroscope=(self), magnetometer=(self), microphone=(), payment=(), usb=()"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.(js|mjs|css|html)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/(favicon.svg|favicon.ico|favicon-16.png|favicon-32.png|favicon-48.png|logo-mark.svg|icon-192.png|icon-512.png|apple-touch-icon.png|manifest.webmanifest|manifest-en.webmanifest|manifest-pt.webmanifest)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/data/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "scope": "ar-amba",
+  "reviewedAt": "2026-10-25",
+  "colorAccuracy": "Aproximación visual desde fotografías; no son códigos oficiales de pintura.",
+  "lines": [
+    {
+      "id": "19",
+      "body": "#DFE2DE",
+      "ink": "#93252C",
+      "accent": "#F5F2E9",
+      "third": "#B8BDB6",
+      "source": "https://tucolectivo.info/linea-19",
+      "confidence": "visual"
+    },
+    {
+      "id": "29",
+      "body": "#234C70",
+      "ink": "#FFFFFF",
+      "accent": "#EED49B",
+      "third": "#CF4746",
+      "source": "https://tucolectivo.info/linea-29",
+      "confidence": "visual"
+    },
+    {
+      "id": "39",
+      "body": "#5A4237",
+      "ink": "#FFFFFF",
+      "accent": "#C6A67B",
+      "third": "#EEE4CC",
+      "source": "https://linea-39.com.ar/la-empresa/historia/",
+      "confidence": "visual"
+    },
+    {
+      "id": "59",
+      "body": "#EFE4C4",
+      "ink": "#28513F",
+      "accent": "#AD4B47",
+      "third": "#EDE2C1",
+      "source": "https://tucolectivo.info/linea-59",
+      "confidence": "visual"
+    },
+    {
+      "id": "60",
+      "body": "#C8373D",
+      "ink": "#FFFFFF",
+      "accent": "#FAF2E4",
+      "third": "#FAF2E4",
+      "source": "https://tucolectivo.info/linea-60",
+      "confidence": "visual"
+    },
+    {
+      "id": "64",
+      "body": "#253855",
+      "ink": "#FFFFFF",
+      "accent": "#B74B4C",
+      "third": "#E1CCA6",
+      "source": "https://linea64.com.ar/",
+      "confidence": "visual"
+    },
+    {
+      "id": "67",
+      "body": "#B73A3D",
+      "ink": "#FFFFFF",
+      "accent": "#F4E7D2",
+      "third": "#C8A366",
+      "source": "https://tucolectivo.info/linea-67",
+      "confidence": "visual"
+    },
+    {
+      "id": "93",
+      "body": "#267044",
+      "ink": "#FFFFFF",
+      "accent": "#F5F2E4",
+      "third": "#23503B",
+      "source": "https://tucolectivo.info/linea-93",
+      "confidence": "visual"
+    },
+    {
+      "id": "111",
+      "body": "#E8E1C5",
+      "ink": "#235E40",
+      "accent": "#CBAE54",
+      "third": "#E8E1C5",
+      "source": "https://tucolectivo.info/linea-111",
+      "confidence": "visual"
+    },
+    {
+      "id": "152",
+      "body": "#214E7F",
+      "ink": "#FFFFFF",
+      "accent": "#B93F45",
+      "third": "#F3F0E5",
+      "source": "https://tucolectivo.info/linea-152",
+      "confidence": "visual"
+    }
+  ]
+}

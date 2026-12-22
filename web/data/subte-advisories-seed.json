@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "name": "Buenos Aires Ciudad · Subte",
+    "listingUrl": "https://buenosaires.gob.ar/gcaba_historico/subte/noticias"
+  },
+  "checkedAt": "2026-08-28T17:00:00.000Z",
+  "events": [
+    {
+      "id": "subte-f3763edb84b1a344598b",
+      "type": "station_closure",
+      "line": "LineaB",
+      "station": "Medrano",
+      "affectedStations": ["Medrano"],
+      "startsAt": "2026-08-31",
+      "untilTime": null,
+      "durationText": "aproximadamente tres meses",
+      "title": "El lunes cierra la estación Medrano por obras de renovación integral",
+      "officialUrl": "https://buenosaires.gob.ar/gcaba_historico/noticias/el-lunes-cierra-la-estacion-medrano-por-obras-de-renovacion-integral",
+      "publishedAt": "2026-08-28",
+      "detectedAt": "2026-08-28T17:00:00.000Z",
+      "confidence": "high"
+    }
+  ],
+  "reviews": [],
+  "seenArticles": [
+    {
+      "officialUrl": "https://buenosaires.gob.ar/gcaba_historico/noticias/el-lunes-cierra-la-estacion-medrano-por-obras-de-renovacion-integral",
+      "publishedAt": "2026-08-28",
+      "result": "accepted",
+      "firstSeenAt": "2026-08-28T17:00:00.000Z",
+      "lastSeenAt": "2026-08-28T17:00:00.000Z"
+    }
+  ],
+  "newEventIds": [],
+  "newReviewIds": []
+}

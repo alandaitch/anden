@@ -87,4 +87,4 @@ Si esta política cambia, se actualizará este documento.
 
 ## Contacto
 
-Alan Daitch — alandaitch@gmail.com
+Alan Daitch — GitHub

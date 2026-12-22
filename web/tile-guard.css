@@ -1,0 +1,38 @@
+.leaflet-control-attribution {
+  max-width: calc(100% - 12px);
+  padding: 1px 4px !important;
+  font-size: 8px !important;
+  line-height: 1.15;
+  text-align: right;
+  white-space: normal;
+}
+
+.map-tile-fallback {
+  position: absolute;
+  z-index: 850;
+  top: 10px;
+  left: 50%;
+  width: min(310px, calc(100% - 24px));
+  transform: translateX(-50%);
+  border: 1px solid #d0d5dd;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 4px 16px rgba(16, 24, 40, 0.12);
+  color: #344054;
+  padding: 8px 10px;
+  text-align: center;
+  font: 600 11px/1.35 system-ui, sans-serif;
+  pointer-events: none;
+}
+
+.map-basemap-degraded {
+  background:
+    linear-gradient(rgba(36, 44, 79, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(36, 44, 79, 0.055) 1px, transparent 1px),
+    #f1f3f0;
+  background-size: 32px 32px;
+}
+
+.map-local-emergency-tile {
+  background: transparent;
+}

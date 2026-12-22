@@ -1,0 +1,2206 @@
+{
+  "$schema": "./schema.catalog.v1.json",
+  "schemaVersion": 1,
+  "updatedAt": "2026-09-01",
+  "sources": [
+    {
+      "name": "Movilidad Rosario",
+      "url": "https://emr.gov.ar/"
+    },
+    {
+      "name": "Mi bici tu bici",
+      "url": "https://www.mibicitubici.gob.ar/"
+    }
+  ],
+  "cities": [
+    {
+      "id": "rosario",
+      "name": {
+        "es": "Rosario",
+        "en": "Rosario",
+        "pt": "Rosário"
+      },
+      "slug": {
+        "es": "rosario",
+        "en": "rosario",
+        "pt": "rosario"
+      }
+    }
+  ],
+  "modes": [
+    {
+      "id": "bus",
+      "kind": "bus",
+      "name": {
+        "es": "Colectivo",
+        "en": "Bus",
+        "pt": "Ônibus"
+      },
+      "pluralName": {
+        "es": "Colectivos",
+        "en": "Buses",
+        "pt": "Ônibus"
+      },
+      "slug": {
+        "es": "colectivos",
+        "en": "buses",
+        "pt": "onibus"
+      },
+      "availability": "live",
+      "source": {
+        "name": "Movilidad Rosario",
+        "url": "https://emr.gov.ar/"
+      },
+      "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+      "lines": [
+        {
+          "id": "1-1",
+          "name": "101 NEGRO",
+          "shortName": "101 N",
+          "operator": "ROSARIO BUS",
+          "color": "#273244",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "101 NEGRO"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-4",
+          "name": "102 ROJO",
+          "shortName": "102 R",
+          "operator": "MOVI",
+          "color": "#DC2626",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "102 ROJO"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-1003",
+          "name": "102 144 NEGRO",
+          "shortName": "102N 144N",
+          "operator": "ROSARIO BUS",
+          "color": "#273244",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "102 144 NEGRO"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-5",
+          "name": "103 NEGRO",
+          "shortName": "103 N",
+          "operator": "ROSARIO BUS",
+          "color": "#273244",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "103 NEGRO"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-6",
+          "name": "103 ROJO",
+          "shortName": "103 R",
+          "operator": "ROSARIO BUS",
+          "color": "#DC2626",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "103 ROJO"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-7",
+          "name": "106 NEGRO",
+          "shortName": "106 N",
+          "operator": "MOVI",
+          "color": "#273244",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "106 NEGRO"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-8",
+          "name": "106 ROJO",
+          "shortName": "106 R",
+          "operator": "MOVI",
+          "color": "#DC2626",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "106 ROJO"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-9",
+          "name": "107 NEGRO",
+          "shortName": "107 N",
+          "operator": "ROSARIO BUS",
+          "color": "#273244",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "107 NEGRO"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-10",
+          "name": "107 ROJO",
+          "shortName": "107 R",
+          "operator": "ROSARIO BUS",
+          "color": "#DC2626",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "107 ROJO"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-11",
+          "name": "110",
+          "shortName": "110",
+          "operator": "ROSARIO BUS",
+          "color": "#0891B2",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "110"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-1073",
+          "name": "112 NEGRO",
+          "shortName": "112 NEGRA",
+          "operator": "MOVI",
+          "color": "#273244",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "112 NEGRO"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-13",
+          "name": "112 ROJO",
+          "shortName": "112 ROJA",
+          "operator": "MOVI",
+          "color": "#DC2626",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "112 ROJO"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-14",
+          "name": "113",
+          "shortName": "113",
+          "operator": "MOVI",
+          "color": "#0891B2",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "113"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-15",
+          "name": "115",
+          "shortName": "115",
+          "operator": "MOVI",
+          "color": "#0891B2",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "115"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-67",
+          "name": "115 AEROPUERTO",
+          "shortName": "115 A",
+          "operator": "MOVI",
+          "color": "#26325A",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "115 AEROPUERTO"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-16",
+          "name": "116",
+          "shortName": "116",
+          "operator": "MOVI",
+          "color": "#0891B2",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "116"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-17",
+          "name": "120",
+          "shortName": "120",
+          "operator": "MOVI",
+          "color": "#0891B2",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "120"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-18",
+          "name": "121",
+          "shortName": "121",
+          "operator": "MOVI",
+          "color": "#0891B2",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "121"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-19",
+          "name": "122 ROJO",
+          "shortName": "122 ROJA",
+          "operator": "ROSARIO BUS",
+          "color": "#DC2626",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "122 ROJO"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-1075",
+          "name": "122 VERDE",
+          "shortName": "122 VERDE",
+          "operator": "ROSARIO BUS",
+          "color": "#15803D",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "122 VERDE"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-21",
+          "name": "123",
+          "shortName": "123",
+          "operator": "MOVI",
+          "color": "#0891B2",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "123"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-1076",
+          "name": "126 NEGRO",
+          "shortName": "126 NEGRA",
+          "operator": "ROSARIO BUS",
+          "color": "#273244",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "126 NEGRO"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-1077",
+          "name": "126 ROJO",
+          "shortName": "126 ROJA",
+          "operator": "ROSARIO BUS",
+          "color": "#DC2626",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "126 ROJO"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-1082",
+          "name": "127",
+          "shortName": "127",
+          "operator": "MOVI",
+          "color": "#0891B2",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "127"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-26",
+          "name": "128 NEGRO",
+          "shortName": "128 N",
+          "operator": "ROSARIO BUS",
+          "color": "#273244",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "128 NEGRO"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-27",
+          "name": "128 ROJO",
+          "shortName": "128 R",
+          "operator": "ROSARIO BUS",
+          "color": "#DC2626",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "128 ROJO"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-28",
+          "name": "129",
+          "shortName": "129",
+          "operator": "MOVI",
+          "color": "#0891B2",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "129"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-29",
+          "name": "130",
+          "shortName": "130",
+          "operator": "ROSARIO BUS",
+          "color": "#0891B2",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "130"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-1078",
+          "name": "131",
+          "shortName": "131",
+          "operator": "MOVI",
+          "color": "#0891B2",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "131"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-1079",
+          "name": "132",
+          "shortName": "132",
+          "operator": "MOVI",
+          "color": "#0891B2",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "132"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-1032",
+          "name": "133 125 NEGRO",
+          "shortName": "133N 125",
+          "operator": "ROSARIO BUS",
+          "color": "#273244",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "133 125 NEGRO"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-1033",
+          "name": "133 125 VERDE",
+          "shortName": "133V 125",
+          "operator": "ROSARIO BUS",
+          "color": "#15803D",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "133 125 VERDE"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-34",
+          "name": "134",
+          "shortName": "134",
+          "operator": "MOVI",
+          "color": "#0891B2",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "134"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-35",
+          "name": "135",
+          "shortName": "135",
+          "operator": "MOVI",
+          "color": "#0891B2",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "135"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-1074",
+          "name": "138 139",
+          "shortName": "138 139",
+          "operator": "ROSARIO BUS",
+          "color": "#0891B2",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "138 139"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-1080",
+          "name": "140",
+          "shortName": "140",
+          "operator": "ROSARIO BUS",
+          "color": "#0891B2",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "140"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-44",
+          "name": "141",
+          "shortName": "141",
+          "operator": "MOVI",
+          "color": "#0891B2",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "141"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-45",
+          "name": "142 NEGRO",
+          "shortName": "142 N",
+          "operator": "ROSARIO BUS",
+          "color": "#273244",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "142 NEGRO"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-46",
+          "name": "142 ROJO",
+          "shortName": "142 R",
+          "operator": "ROSARIO BUS",
+          "color": "#DC2626",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "142 ROJO"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-1048",
+          "name": "143 136 137 NEGRO",
+          "shortName": "143N 136 137",
+          "operator": "ROSARIO BUS",
+          "color": "#273244",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "143 136 137 NEGRO"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-1049",
+          "name": "143 136 137 ROJO",
+          "shortName": "143R 136 137",
+          "operator": "ROSARIO BUS",
+          "color": "#DC2626",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "143 136 137 ROJO"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-1052",
+          "name": "145 133 CABIN 9",
+          "shortName": "145 133 C9",
+          "operator": "ROSARIO BUS",
+          "color": "#26325A",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "145 133 CABIN 9"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-1053",
+          "name": "145 133 SOLDINI",
+          "shortName": "145 133 S",
+          "operator": "ROSARIO BUS",
+          "color": "#26325A",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "145 133 SOLDINI"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-54",
+          "name": "146 NEGRO",
+          "shortName": "146 N",
+          "operator": "ROSARIO BUS",
+          "color": "#273244",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "146 NEGRO"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-55",
+          "name": "146 ROJO",
+          "shortName": "146 R",
+          "operator": "ROSARIO BUS",
+          "color": "#DC2626",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "146 ROJO"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-56",
+          "name": "153 NEGRO",
+          "shortName": "153 N",
+          "operator": "MOVI",
+          "color": "#273244",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "153 NEGRO"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-58",
+          "name": "153 ROJO",
+          "shortName": "153 R",
+          "operator": "MOVI",
+          "color": "#DC2626",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "153 ROJO"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-70",
+          "name": "RONDA CUR-SUR",
+          "shortName": "CUR-SUR",
+          "operator": "MOVI",
+          "color": "#0891B2",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "RONDA CUR-SUR"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-69",
+          "name": "Enlace NorOeste",
+          "shortName": "E. NOROESTE",
+          "operator": "MOVI",
+          "color": "#0891B2",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "Enlace NorOeste"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-97",
+          "name": "ENLACE AVELLANEDA",
+          "shortName": "ENL.AVE.OES.",
+          "operator": "MOVI",
+          "color": "#0891B2",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "ENLACE AVELLANEDA"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-68",
+          "name": "ENLACE SANTA LUCIA",
+          "shortName": "ENL.STA.LUC.",
+          "operator": "MOVI",
+          "color": "#0891B2",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "ENLACE SANTA LUCIA"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-1091",
+          "name": "ENLACE URIBURU",
+          "shortName": "ENL.URIBURU",
+          "operator": "MOVI",
+          "color": "#0891B2",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "ENLACE URIBURU"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        },
+        {
+          "id": "1-64",
+          "name": "K",
+          "shortName": "K",
+          "operator": "MOVI",
+          "color": "#0891B2",
+          "availability": "live",
+          "source": {
+            "name": "Movilidad Rosario",
+            "url": "https://emr.gov.ar/"
+          },
+          "branches": [
+            "K"
+          ],
+          "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+          "indexable": true
+        }
+      ]
+    },
+    {
+      "id": "bike",
+      "kind": "bike",
+      "name": {
+        "es": "Bici pública",
+        "en": "Public bike",
+        "pt": "Bicicleta pública"
+      },
+      "pluralName": {
+        "es": "Bicis públicas",
+        "en": "Public bikes",
+        "pt": "Bicicletas públicas"
+      },
+      "slug": {
+        "es": "bicis-publicas",
+        "en": "public-bikes",
+        "pt": "bicicletas-publicas"
+      },
+      "availability": "live",
+      "source": {
+        "name": "Mi bici tu bici",
+        "url": "https://www.mibicitubici.gob.ar/"
+      },
+      "appHref": "/#v=cerca&lat=-32.9468&lng=-60.6393&place=Rosario",
+      "indexPlaces": true,
+      "lines": [
+        {
+          "id": "mi-bici-tu-bici",
+          "name": "Mi bici tu bici",
+          "shortName": "Bici",
+          "availability": "live",
+          "places": [
+            {
+              "id": "87",
+              "name": {
+                "es": "87-73 · San Martín y Quintana",
+                "en": "87-73 · San Martín y Quintana bike station",
+                "pt": "Estação 87-73 · San Martín y Quintana"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.982582,
+              "lng": -60.645027,
+              "indexable": true
+            },
+            {
+              "id": "109",
+              "name": {
+                "es": "109-93 · 27 de Febrero y San Nicolas",
+                "en": "109-93 · 27 de Febrero y San Nicolas bike station",
+                "pt": "Estação 109-93 · 27 de Febrero y San Nicolas"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.961474280643294,
+              "lng": -60.67795206103914,
+              "indexable": true
+            },
+            {
+              "id": "27",
+              "name": {
+                "es": "27-21 · Abasto",
+                "en": "27-21 · Abasto bike station",
+                "pt": "Estação 27-21 · Abasto"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.962680960480846,
+              "lng": -60.64523935317993,
+              "indexable": true
+            },
+            {
+              "id": "47",
+              "name": {
+                "es": "47-43 · Alto Rosario",
+                "en": "47-43 · Alto Rosario bike station",
+                "pt": "Estação 47-43 · Alto Rosario"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.92653599347845,
+              "lng": -60.6690788269043,
+              "indexable": true
+            },
+            {
+              "id": "51",
+              "name": {
+                "es": "51-46 · Arroyito",
+                "en": "51-46 · Arroyito bike station",
+                "pt": "Estação 51-46 · Arroyito"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.916072619129054,
+              "lng": -60.673173501081465,
+              "indexable": true
+            },
+            {
+              "id": "57",
+              "name": {
+                "es": "57-53 · Avellaneda y Córdoba",
+                "en": "57-53 · Avellaneda y Córdoba bike station",
+                "pt": "Estação 57-53 · Avellaneda y Córdoba"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.939457,
+              "lng": -60.679149,
+              "indexable": true
+            },
+            {
+              "id": "95",
+              "name": {
+                "es": "95-83 · Ayacucho y Arijón",
+                "en": "95-83 · Ayacucho y Arijón bike station",
+                "pt": "Estação 95-83 · Ayacucho y Arijón"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -33.002331,
+              "lng": -60.636076,
+              "indexable": true
+            },
+            {
+              "id": "52",
+              "name": {
+                "es": "52-35 · Barrio Agote",
+                "en": "52-35 · Barrio Agote bike station",
+                "pt": "Estação 52-35 · Barrio Agote"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.934106315234914,
+              "lng": -60.66570220787048,
+              "indexable": true
+            },
+            {
+              "id": "38",
+              "name": {
+                "es": "38-37 · Barrio Hospitales",
+                "en": "38-37 · Barrio Hospitales bike station",
+                "pt": "Estação 38-37 · Barrio Hospitales"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.97084968284816,
+              "lng": -60.64461708068848,
+              "indexable": true
+            },
+            {
+              "id": "54",
+              "name": {
+                "es": "54-23 · Barrio Lourdes",
+                "en": "54-23 · Barrio Lourdes bike station",
+                "pt": "Estação 54-23 · Barrio Lourdes"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.947594287181566,
+              "lng": -60.662102683372495,
+              "indexable": true
+            },
+            {
+              "id": "30",
+              "name": {
+                "es": "30-24 · Barrio Martin",
+                "en": "30-24 · Barrio Martin bike station",
+                "pt": "Estação 30-24 · Barrio Martin"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.95339515393067,
+              "lng": -60.62930703163147,
+              "indexable": true
+            },
+            {
+              "id": "33",
+              "name": {
+                "es": "33-29 · Barrio Parque",
+                "en": "33-29 · Barrio Parque bike station",
+                "pt": "Estação 33-29 · Barrio Parque"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.95894064873677,
+              "lng": -60.67002296447754,
+              "indexable": true
+            },
+            {
+              "id": "46",
+              "name": {
+                "es": "46-39 · Bella Vista",
+                "en": "46-39 · Bella Vista bike station",
+                "pt": "Estação 46-39 · Bella Vista"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.957783865637914,
+              "lng": -60.68373441696167,
+              "indexable": true
+            },
+            {
+              "id": "106",
+              "name": {
+                "es": "106-91 · Buenos Aires y 9 de Julio",
+                "en": "106-91 · Buenos Aires y 9 de Julio bike station",
+                "pt": "Estação 106-91 · Buenos Aires y 9 de Julio"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.954599,
+              "lng": -60.63454,
+              "indexable": true
+            },
+            {
+              "id": "112",
+              "name": {
+                "es": "112-99 · Bv. Oroño y Dr. Riva",
+                "en": "112-99 · Bv. Oroño y Dr. Riva bike station",
+                "pt": "Estação 112-99 · Bv. Oroño y Dr. Riva"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.9812269,
+              "lng": -60.6630621,
+              "indexable": true
+            },
+            {
+              "id": "110",
+              "name": {
+                "es": "110-100 · Bv. Oroño y Gutierrez",
+                "en": "110-100 · Bv. Oroño y Gutierrez bike station",
+                "pt": "Estação 110-100 · Bv. Oroño y Gutierrez"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.9938616,
+              "lng": -60.6652264,
+              "indexable": true
+            },
+            {
+              "id": "111",
+              "name": {
+                "es": "111-101 · Bv. Oroño y Lamadrid",
+                "en": "111-101 · Bv. Oroño y Lamadrid bike station",
+                "pt": "Estação 111-101 · Bv. Oroño y Lamadrid"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.99787451818087,
+              "lng": -60.665165703757964,
+              "indexable": true
+            },
+            {
+              "id": "35",
+              "name": {
+                "es": "35-34 · CC Echesortu",
+                "en": "35-34 · CC Echesortu bike station",
+                "pt": "Estação 35-34 · CC Echesortu"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.94575602519591,
+              "lng": -60.672104358673096,
+              "indexable": true
+            },
+            {
+              "id": "45",
+              "name": {
+                "es": "45-45 · CC Echesortu II",
+                "en": "45-45 · CC Echesortu II bike station",
+                "pt": "Estação 45-45 · CC Echesortu II"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.944418997251766,
+              "lng": -60.68002223968506,
+              "indexable": true
+            },
+            {
+              "id": "53",
+              "name": {
+                "es": "53-40 · Cinco esquinas",
+                "en": "53-40 · Cinco esquinas bike station",
+                "pt": "Estação 53-40 · Cinco esquinas"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.95708325593757,
+              "lng": -60.676323755569456,
+              "indexable": true
+            },
+            {
+              "id": "5",
+              "name": {
+                "es": "5-5 · Ciudad Univ. I",
+                "en": "5-5 · Ciudad Univ. I bike station",
+                "pt": "Estação 5-5 · Ciudad Univ. I"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.96736625395059,
+              "lng": -60.62357246875763,
+              "indexable": true
+            },
+            {
+              "id": "6",
+              "name": {
+                "es": "6-6 · Ciudad Univ. II",
+                "en": "6-6 · Ciudad Univ. II bike station",
+                "pt": "Estação 6-6 · Ciudad Univ. II"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.96850040867347,
+              "lng": -60.62398016452789,
+              "indexable": false
+            },
+            {
+              "id": "37",
+              "name": {
+                "es": "37-49 · Club Provincial",
+                "en": "37-49 · Club Provincial bike station",
+                "pt": "Estação 37-49 · Club Provincial"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.971511248782775,
+              "lng": -60.6603080034256,
+              "indexable": true
+            },
+            {
+              "id": "85",
+              "name": {
+                "es": "85-72 · Costa Alta",
+                "en": "85-72 · Costa Alta bike station",
+                "pt": "Estação 85-72 · Costa Alta"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.8736414,
+              "lng": -60.6890764,
+              "indexable": true
+            },
+            {
+              "id": "77",
+              "name": {
+                "es": "77-67 · Cuatro Plazas",
+                "en": "77-67 · Cuatro Plazas bike station",
+                "pt": "Estação 77-67 · Cuatro Plazas"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.940247,
+              "lng": -60.711147,
+              "indexable": true
+            },
+            {
+              "id": "98",
+              "name": {
+                "es": "98-85 · De la Resistencia",
+                "en": "98-85 · De la Resistencia bike station",
+                "pt": "Estação 98-85 · De la Resistencia"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.98661,
+              "lng": -60.628047,
+              "indexable": true
+            },
+            {
+              "id": "104",
+              "name": {
+                "es": "104-94 · Diagonales",
+                "en": "104-94 · Diagonales bike station",
+                "pt": "Estação 104-94 · Diagonales"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.966915,
+              "lng": -60.671761,
+              "indexable": true
+            },
+            {
+              "id": "17",
+              "name": {
+                "es": "17-17 · Distrito Centro",
+                "en": "17-17 · Distrito Centro bike station",
+                "pt": "Estação 17-17 · Distrito Centro"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.935878648179575,
+              "lng": -60.64261347055435,
+              "indexable": true
+            },
+            {
+              "id": "82",
+              "name": {
+                "es": "82-69 · Distrito Noroeste",
+                "en": "82-69 · Distrito Noroeste bike station",
+                "pt": "Estação 82-69 · Distrito Noroeste"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.928205,
+              "lng": -60.712881,
+              "indexable": true
+            },
+            {
+              "id": "58",
+              "name": {
+                "es": "58-54 · Distrito Oeste",
+                "en": "58-54 · Distrito Oeste bike station",
+                "pt": "Estação 58-54 · Distrito Oeste"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.9581866,
+              "lng": -60.6913242,
+              "indexable": true
+            },
+            {
+              "id": "102",
+              "name": {
+                "es": "102-96 · Distrito Sudoeste",
+                "en": "102-96 · Distrito Sudoeste bike station",
+                "pt": "Estação 102-96 · Distrito Sudoeste"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.983896,
+              "lng": -60.676701,
+              "indexable": true
+            },
+            {
+              "id": "88",
+              "name": {
+                "es": "88-74 · Distrito Sur",
+                "en": "88-74 · Distrito Sur bike station",
+                "pt": "Estação 88-74 · Distrito Sur"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.990427,
+              "lng": -60.643197,
+              "indexable": true
+            },
+            {
+              "id": "34",
+              "name": {
+                "es": "34-30 · Estadio Municipal",
+                "en": "34-30 · Estadio Municipal bike station",
+                "pt": "Estação 34-30 · Estadio Municipal"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.963612638052126,
+              "lng": -60.66525936126709,
+              "indexable": true
+            },
+            {
+              "id": "10",
+              "name": {
+                "es": "10-10 · Fac. Ciencias Económicas",
+                "en": "10-10 · Fac. Ciencias Económicas bike station",
+                "pt": "Estação 10-10 · Fac. Ciencias Económicas"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.94996730598237,
+              "lng": -60.654785335063934,
+              "indexable": true
+            },
+            {
+              "id": "4",
+              "name": {
+                "es": "4-4 · Fac. de Ingeniería",
+                "en": "4-4 · Fac. de Ingeniería bike station",
+                "pt": "Estação 4-4 · Fac. de Ingeniería"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.959215213707765,
+              "lng": -60.62944918870926,
+              "indexable": true
+            },
+            {
+              "id": "8",
+              "name": {
+                "es": "8-8 · Fac. Medicina",
+                "en": "8-8 · Fac. Medicina bike station",
+                "pt": "Estação 8-8 · Fac. Medicina"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.9403492658816,
+              "lng": -60.665243268013,
+              "indexable": true
+            },
+            {
+              "id": "26",
+              "name": {
+                "es": "26-26 · Gimnasio UNR",
+                "en": "26-26 · Gimnasio UNR bike station",
+                "pt": "Estação 26-26 · Gimnasio UNR"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.94041229412281,
+              "lng": -60.64960062503815,
+              "indexable": true
+            },
+            {
+              "id": "22",
+              "name": {
+                "es": "22-33 · HECA / UCA",
+                "en": "22-33 · HECA / UCA bike station",
+                "pt": "Estação 22-33 · HECA / UCA"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.95206724436681,
+              "lng": -60.67079275846481,
+              "indexable": true
+            },
+            {
+              "id": "100",
+              "name": {
+                "es": "100-86 · La Guardia",
+                "en": "100-86 · La Guardia bike station",
+                "pt": "Estação 100-86 · La Guardia"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.99091227,
+              "lng": -60.65696083,
+              "indexable": true
+            },
+            {
+              "id": "70",
+              "name": {
+                "es": "70-61 · La Rambla",
+                "en": "70-61 · La Rambla bike station",
+                "pt": "Estação 70-61 · La Rambla"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.89180515414552,
+              "lng": -60.68577111042986,
+              "indexable": true
+            },
+            {
+              "id": "43",
+              "name": {
+                "es": "43-47 · Lagos y Segui",
+                "en": "43-47 · Lagos y Segui bike station",
+                "pt": "Estação 43-47 · Lagos y Segui"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.974683996129144,
+              "lng": -60.669100284576416,
+              "indexable": true
+            },
+            {
+              "id": "92",
+              "name": {
+                "es": "92-79 · Las Heras",
+                "en": "92-79 · Las Heras bike station",
+                "pt": "Estação 92-79 · Las Heras"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.99968591719347,
+              "lng": -60.64309500526114,
+              "indexable": true
+            },
+            {
+              "id": "62",
+              "name": {
+                "es": "62-57 · Lisandro de la Torre",
+                "en": "62-57 · Lisandro de la Torre bike station",
+                "pt": "Estação 62-57 · Lisandro de la Torre"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.91422795893311,
+              "lng": -60.686350568660984,
+              "indexable": true
+            },
+            {
+              "id": "76",
+              "name": {
+                "es": "76-66 · Mendoza y Magallanes",
+                "en": "76-66 · Mendoza y Magallanes bike station",
+                "pt": "Estação 76-66 · Mendoza y Magallanes"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.940079,
+              "lng": -60.705073,
+              "indexable": true
+            },
+            {
+              "id": "74",
+              "name": {
+                "es": "74-64 · Mendoza y Sucre",
+                "en": "74-64 · Mendoza y Sucre bike station",
+                "pt": "Estação 74-64 · Mendoza y Sucre"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.942375,
+              "lng": -60.691032,
+              "indexable": true
+            },
+            {
+              "id": "91",
+              "name": {
+                "es": "91-77 · Monumento Nacional a la Bandera",
+                "en": "91-77 · Monumento Nacional a la Bandera bike station",
+                "pt": "Estação 91-77 · Monumento Nacional a la Bandera"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.94793448901754,
+              "lng": -60.62874616458971,
+              "indexable": true
+            },
+            {
+              "id": "1",
+              "name": {
+                "es": "1-1 · Museo Castagnino",
+                "en": "1-1 · Museo Castagnino bike station",
+                "pt": "Estação 1-1 · Museo Castagnino"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.95421439665977,
+              "lng": -60.655986964702606,
+              "indexable": true
+            },
+            {
+              "id": "93",
+              "name": {
+                "es": "93-80 · O'Higgins",
+                "en": "93-80 · O'Higgins bike station",
+                "pt": "Estação 93-80 · O'Higgins"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.999253,
+              "lng": -60.629811,
+              "indexable": true
+            },
+            {
+              "id": "103",
+              "name": {
+                "es": "103-102 · Oroño y Ombú",
+                "en": "103-102 · Oroño y Ombú bike station",
+                "pt": "Estação 103-102 · Oroño y Ombú"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -33.006679,
+              "lng": -60.664799,
+              "indexable": true
+            },
+            {
+              "id": "69",
+              "name": {
+                "es": "69-55 · PAMI II",
+                "en": "69-55 · PAMI II bike station",
+                "pt": "Estação 69-55 · PAMI II"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.91293717782394,
+              "lng": -60.68009608761775,
+              "indexable": true
+            },
+            {
+              "id": "72",
+              "name": {
+                "es": "72-63 · Parque Alem",
+                "en": "72-63 · Parque Alem bike station",
+                "pt": "Estação 72-63 · Parque Alem"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.910503,
+              "lng": -60.677572,
+              "indexable": true
+            },
+            {
+              "id": "24",
+              "name": {
+                "es": "24-36 · Parque de la Arenera",
+                "en": "24-36 · Parque de la Arenera bike station",
+                "pt": "Estação 24-36 · Parque de la Arenera"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.92663505330592,
+              "lng": -60.65880596637726,
+              "indexable": true
+            },
+            {
+              "id": "18",
+              "name": {
+                "es": "18-18 · Parque España",
+                "en": "18-18 · Parque España bike station",
+                "pt": "Estação 18-18 · Parque España"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.94099755421734,
+              "lng": -60.63473045825958,
+              "indexable": true
+            },
+            {
+              "id": "28",
+              "name": {
+                "es": "28-32 · Parque Hipólito Yrigoyen",
+                "en": "28-32 · Parque Hipólito Yrigoyen bike station",
+                "pt": "Estação 28-32 · Parque Hipólito Yrigoyen"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.96806835144843,
+              "lng": -60.64059376716614,
+              "indexable": true
+            },
+            {
+              "id": "39",
+              "name": {
+                "es": "39-38 · Parque Hipólito Yrigoyen II",
+                "en": "39-38 · Parque Hipólito Yrigoyen II bike station",
+                "pt": "Estação 39-38 · Parque Hipólito Yrigoyen II"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.96977681526667,
+              "lng": -60.633952617645264,
+              "indexable": true
+            },
+            {
+              "id": "21",
+              "name": {
+                "es": "21-19 · Parque Independencia I",
+                "en": "21-19 · Parque Independencia I bike station",
+                "pt": "Estação 21-19 · Parque Independencia I"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.95358421061909,
+              "lng": -60.66343545913696,
+              "indexable": true
+            },
+            {
+              "id": "23",
+              "name": {
+                "es": "23-31 · Parque Independencia II",
+                "en": "23-31 · Parque Independencia II bike station",
+                "pt": "Estação 23-31 · Parque Independencia II"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.96512040461018,
+              "lng": -60.65592795610428,
+              "indexable": true
+            },
+            {
+              "id": "2",
+              "name": {
+                "es": "2-2 · Paseo Pellegrini",
+                "en": "2-2 · Paseo Pellegrini bike station",
+                "pt": "Estação 2-2 · Paseo Pellegrini"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.956663076908484,
+              "lng": -60.64486920833588,
+              "indexable": true
+            },
+            {
+              "id": "36",
+              "name": {
+                "es": "36-20 · Paseo Pellegrini II",
+                "en": "36-20 · Paseo Pellegrini II bike station",
+                "pt": "Estação 36-20 · Paseo Pellegrini II"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.9556277975818,
+              "lng": -60.651172399520874,
+              "indexable": true
+            },
+            {
+              "id": "41",
+              "name": {
+                "es": "41-41 · Pellegrini y Avellaneda",
+                "en": "41-41 · Pellegrini y Avellaneda bike station",
+                "pt": "Estação 41-41 · Pellegrini y Avellaneda"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.95019913442736,
+              "lng": -60.68156719207764,
+              "indexable": true
+            },
+            {
+              "id": "16",
+              "name": {
+                "es": "16-16 · Pichincha",
+                "en": "16-16 · Pichincha bike station",
+                "pt": "Estação 16-16 · Pichincha"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.93664295494056,
+              "lng": -60.651848591567685,
+              "indexable": true
+            },
+            {
+              "id": "31",
+              "name": {
+                "es": "31-25 · Pichincha II",
+                "en": "31-25 · Pichincha II bike station",
+                "pt": "Estação 31-25 · Pichincha II"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.935162788101124,
+              "lng": -60.65977692604065,
+              "indexable": true
+            },
+            {
+              "id": "15",
+              "name": {
+                "es": "15-15 · Plaza 25 de Mayo",
+                "en": "15-15 · Plaza 25 de Mayo bike station",
+                "pt": "Estação 15-15 · Plaza 25 de Mayo"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.94755220262625,
+              "lng": -60.63288778066635,
+              "indexable": true
+            },
+            {
+              "id": "67",
+              "name": {
+                "es": "67-60 · Plaza Alberdi",
+                "en": "67-60 · Plaza Alberdi bike station",
+                "pt": "Estação 67-60 · Plaza Alberdi"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.894645560577175,
+              "lng": -60.69265425549448,
+              "indexable": true
+            },
+            {
+              "id": "75",
+              "name": {
+                "es": "75-65 · Plaza Azcuénaga",
+                "en": "75-65 · Plaza Azcuénaga bike station",
+                "pt": "Estação 75-65 · Plaza Azcuénaga"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.941427,
+              "lng": -60.696252,
+              "indexable": true
+            },
+            {
+              "id": "32",
+              "name": {
+                "es": "32-27 · Plaza Cooperación",
+                "en": "32-27 · Plaza Cooperación bike station",
+                "pt": "Estação 32-27 · Plaza Cooperación"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.94162782998716,
+              "lng": -60.63880205154419,
+              "indexable": true
+            },
+            {
+              "id": "49",
+              "name": {
+                "es": "49-52 · Plaza Eva Duarte de Perón",
+                "en": "49-52 · Plaza Eva Duarte de Perón bike station",
+                "pt": "Estação 49-52 · Plaza Eva Duarte de Perón"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.97858114396427,
+              "lng": -60.63432276248932,
+              "indexable": true
+            },
+            {
+              "id": "40",
+              "name": {
+                "es": "40-51 · Plaza Gral. Toribio de Luzuriaga",
+                "en": "40-51 · Plaza Gral. Toribio de Luzuriaga bike station",
+                "pt": "Estação 40-51 · Plaza Gral. Toribio de Luzuriaga"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.97733374029842,
+              "lng": -60.64409136772156,
+              "indexable": true
+            },
+            {
+              "id": "3",
+              "name": {
+                "es": "3-3 · Plaza López",
+                "en": "3-3 · Plaza López bike station",
+                "pt": "Estação 3-3 · Plaza López"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.95812144981906,
+              "lng": -60.63670188188553,
+              "indexable": true
+            },
+            {
+              "id": "13",
+              "name": {
+                "es": "13-14 · Plaza Montenegro",
+                "en": "13-14 · Plaza Montenegro bike station",
+                "pt": "Estação 13-14 · Plaza Montenegro"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.9493843560409,
+              "lng": -60.63740864396095,
+              "indexable": true
+            },
+            {
+              "id": "12",
+              "name": {
+                "es": "12-12 · Plaza Pringles",
+                "en": "12-12 · Plaza Pringles bike station",
+                "pt": "Estação 12-12 · Plaza Pringles"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.94531035146112,
+              "lng": -60.644497722387314,
+              "indexable": true
+            },
+            {
+              "id": "11",
+              "name": {
+                "es": "11-11 · Plaza San Martín",
+                "en": "11-11 · Plaza San Martín bike station",
+                "pt": "Estação 11-11 · Plaza San Martín"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.94402733877261,
+              "lng": -60.650536715984344,
+              "indexable": true
+            },
+            {
+              "id": "14",
+              "name": {
+                "es": "14-13 · Plaza Sarmiento",
+                "en": "14-13 · Plaza Sarmiento bike station",
+                "pt": "Estação 14-13 · Plaza Sarmiento"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.94882616098827,
+              "lng": -60.641776621341705,
+              "indexable": true
+            },
+            {
+              "id": "25",
+              "name": {
+                "es": "25-28 · Plaza Suecia",
+                "en": "25-28 · Plaza Suecia bike station",
+                "pt": "Estação 25-28 · Plaza Suecia"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.93184904583995,
+              "lng": -60.65018132328987,
+              "indexable": true
+            },
+            {
+              "id": "97",
+              "name": {
+                "es": "97-84 · Polo Tecnológico",
+                "en": "97-84 · Polo Tecnológico bike station",
+                "pt": "Estação 97-84 · Polo Tecnológico"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.995666,
+              "lng": -60.63696,
+              "indexable": true
+            },
+            {
+              "id": "60",
+              "name": {
+                "es": "60-56 · Portal Rosario",
+                "en": "60-56 · Portal Rosario bike station",
+                "pt": "Estação 60-56 · Portal Rosario"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.9093257,
+              "lng": -60.6833951,
+              "indexable": true
+            },
+            {
+              "id": "78",
+              "name": {
+                "es": "78-68 · Provincias Unidas y Eva Perón",
+                "en": "78-68 · Provincias Unidas y Eva Perón bike station",
+                "pt": "Estação 78-68 · Provincias Unidas y Eva Perón"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.933226,
+              "lng": -60.713076,
+              "indexable": true
+            },
+            {
+              "id": "42",
+              "name": {
+                "es": "42-44 · Puerto Norte",
+                "en": "42-44 · Puerto Norte bike station",
+                "pt": "Estação 42-44 · Puerto Norte"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.92301479484789,
+              "lng": -60.66567778587341,
+              "indexable": true
+            },
+            {
+              "id": "9",
+              "name": {
+                "es": "9-9 · Pueyrredón",
+                "en": "9-9 · Pueyrredón bike station",
+                "pt": "Estação 9-9 · Pueyrredón"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.945899,
+              "lng": -60.657239,
+              "indexable": true
+            },
+            {
+              "id": "101",
+              "name": {
+                "es": "101-88 · Pueyrredón y Tucumán",
+                "en": "101-88 · Pueyrredón y Tucumán bike station",
+                "pt": "Estação 101-88 · Pueyrredón y Tucumán"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.938759,
+              "lng": -60.65622,
+              "indexable": true
+            },
+            {
+              "id": "50",
+              "name": {
+                "es": "50-42 · Refinería",
+                "en": "50-42 · Refinería bike station",
+                "pt": "Estação 50-42 · Refinería"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.92171051403622,
+              "lng": -60.674591048545835,
+              "indexable": true
+            },
+            {
+              "id": "29",
+              "name": {
+                "es": "29-22 · República de la Sexta",
+                "en": "29-22 · República de la Sexta bike station",
+                "pt": "Estação 29-22 · República de la Sexta"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.96399070730771,
+              "lng": -60.63680648803711,
+              "indexable": true
+            },
+            {
+              "id": "84",
+              "name": {
+                "es": "84-71 · Rondeau y Martín Fierro",
+                "en": "84-71 · Rondeau y Martín Fierro bike station",
+                "pt": "Estação 84-71 · Rondeau y Martín Fierro"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.878274,
+              "lng": -60.697782,
+              "indexable": true
+            },
+            {
+              "id": "83",
+              "name": {
+                "es": "83-70 · Rondeau y Ricardo Núñez",
+                "en": "83-70 · Rondeau y Ricardo Núñez bike station",
+                "pt": "Estação 83-70 · Rondeau y Ricardo Núñez"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.884702,
+              "lng": -60.695824,
+              "indexable": true
+            },
+            {
+              "id": "73",
+              "name": {
+                "es": "73-58 · Rondeau y Sorrento",
+                "en": "73-58 · Rondeau y Sorrento bike station",
+                "pt": "Estação 73-58 · Rondeau y Sorrento"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.906549276588485,
+              "lng": -60.688922467747204,
+              "indexable": true
+            },
+            {
+              "id": "68",
+              "name": {
+                "es": "68-59 · Rondeau y Washington",
+                "en": "68-59 · Rondeau y Washington bike station",
+                "pt": "Estação 68-59 · Rondeau y Washington"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.9004262817609,
+              "lng": -60.69081468532575,
+              "indexable": true
+            },
+            {
+              "id": "89",
+              "name": {
+                "es": "89-75 · Rosario Norte",
+                "en": "89-75 · Rosario Norte bike station",
+                "pt": "Estação 89-75 · Rosario Norte"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.930972,
+              "lng": -60.657499,
+              "indexable": true
+            },
+            {
+              "id": "94",
+              "name": {
+                "es": "94-78 · San Martín y Arijón",
+                "en": "94-78 · San Martín y Arijón bike station",
+                "pt": "Estação 94-78 · San Martín y Arijón"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -33.002414,
+              "lng": -60.649179,
+              "indexable": true
+            },
+            {
+              "id": "99",
+              "name": {
+                "es": "99-81 · San Martín y Cabildo",
+                "en": "99-81 · San Martín y Cabildo bike station",
+                "pt": "Estação 99-81 · San Martín y Cabildo"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -33.0078763,
+              "lng": -60.6503745,
+              "indexable": true
+            },
+            {
+              "id": "90",
+              "name": {
+                "es": "90-76 · San Martín y Regimiento 11",
+                "en": "90-76 · San Martín y Regimiento 11 bike station",
+                "pt": "Estação 90-76 · San Martín y Regimiento 11"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.998501,
+              "lng": -60.648263,
+              "indexable": true
+            },
+            {
+              "id": "105",
+              "name": {
+                "es": "105-82 · San Martín y Uriburu",
+                "en": "105-82 · San Martín y Uriburu bike station",
+                "pt": "Estação 105-82 · San Martín y Uriburu"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.991173,
+              "lng": -60.64682,
+              "indexable": true
+            },
+            {
+              "id": "7",
+              "name": {
+                "es": "7-7 · Terminal",
+                "en": "7-7 · Terminal bike station",
+                "pt": "Estação 7-7 · Terminal"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.93944885753075,
+              "lng": -60.67054331302643,
+              "indexable": true
+            },
+            {
+              "id": "108",
+              "name": {
+                "es": "108-98 · Uriburu y Rodriguez",
+                "en": "108-98 · Uriburu y Rodriguez bike station",
+                "pt": "Estação 108-98 · Uriburu y Rodriguez"
+              },
+              "kind": "dock",
+              "cityId": "rosario",
+              "lat": -32.991532,
+              "lng": -60.670695,
+              "indexable": true
+            }
+          ],
+          "indexable": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "./schema.v1.json",
+  "schemaVersion": 1,
+  "id": "rosario",
+  "status": "published",
+  "updatedAt": "2026-09-01",
+  "country": {
+    "code": "AR",
+    "name": { "es": "Argentina", "en": "Argentina", "pt": "Argentina" },
+    "slug": "argentina"
+  },
+  "name": { "es": "Rosario", "en": "Rosario", "pt": "Rosário" },
+  "slug": { "es": "rosario", "en": "rosario", "pt": "rosario" },
+  "sources": [
+    { "name": "Movilidad Rosario", "url": "https://emr.gov.ar/" },
+    { "name": "Mi bici tu bici", "url": "https://www.mibicitubici.gob.ar/" }
+  ],
+  "adapter": { "type": "normalized-v1", "catalog": "./rosario.transport.json" }
+}

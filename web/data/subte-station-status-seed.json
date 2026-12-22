@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "name": "Buenos Aires Ciudad · Subte",
+    "statusUrl": "https://buenosaires.gob.ar/gcaba_historico/subte"
+  },
+  "verifiedAt": "2026-08-28T00:00:00.000Z",
+  "stations": [
+    {
+      "line": "LineaD",
+      "station": "Tribunales",
+      "status": "closed",
+      "usable": false,
+      "since": "2026-03-02",
+      "reason": "Cerrada por obras de renovación integral.",
+      "officialUrl": "https://buenosaires.gob.ar/gcaba_historico/noticias/subte-el-lunes-cierra-la-estacion-tribunales-por-obras-de-renovacion",
+      "observedAt": "2026-08-28T00:00:00.000Z"
+    },
+    {
+      "line": "LineaE",
+      "station": "Entre Ríos",
+      "status": "closed",
+      "usable": false,
+      "since": "2026-08-20",
+      "reason": "Cerrada por obras de renovación integral.",
+      "officialUrl": "https://buenosaires.gob.ar/gcaba_historico/noticias/subte-manana-cierra-la-estacion-entre-rios-por-obras-de-renovacion",
+      "observedAt": "2026-08-28T00:00:00.000Z"
+    },
+    {
+      "line": "LineaE",
+      "station": "General Urquiza",
+      "status": "closed",
+      "usable": false,
+      "since": "2026-08-03",
+      "reason": "Cerrada por obras de renovación integral.",
+      "officialUrl": "https://buenosaires.gob.ar/gcaba_historico/noticias/el-lunes-3-de-agosto-cierra-la-estacion-general-urquiza-por-obras-de",
+      "observedAt": "2026-08-28T00:00:00.000Z"
+    }
+  ],
+  "pendingReopen": {}
+}
