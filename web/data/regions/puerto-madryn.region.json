@@ -1,0 +1,19 @@
+{
+  "$schema": "./schema.v1.json",
+  "schemaVersion": 1,
+  "id": "puerto-madryn",
+  "status": "published",
+  "updatedAt": "2026-09-01",
+  "country": {
+    "code": "AR",
+    "name": { "es": "Argentina", "en": "Argentina", "pt": "Argentina" },
+    "slug": "argentina"
+  },
+  "name": { "es": "Puerto Madryn", "en": "Puerto Madryn", "pt": "Puerto Madryn" },
+  "slug": { "es": "puerto-madryn", "en": "puerto-madryn", "pt": "puerto-madryn" },
+  "sources": [
+    { "name": "Municipalidad de Puerto Madryn", "url": "https://www.madryn.gob.ar/lineas-de-transporte-urbano/" },
+    { "name": "MadrynBus", "url": "https://madrynbus.com/web/urbano/?conf=ceferino" }
+  ],
+  "adapter": { "type": "normalized-v1", "catalog": "./puerto-madryn.transport.json" }
+}

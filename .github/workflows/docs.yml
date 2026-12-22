@@ -1,4 +1,4 @@
-name: Validar documentación pública
+name: Validar el código público
 
 on:
   pull_request:
@@ -15,7 +15,8 @@ jobs:
       - uses: actions/checkout@v6
       - uses: actions/setup-node@v6
         with:
-          node-version: 22
+          node-version: 24
           cache: npm
       - run: npm ci
+      - run: npm run build
       - run: npm test

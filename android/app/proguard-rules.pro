@@ -1,0 +1,4 @@
+-keep class com.google.androidbrowserhelper.** { *; }
+-keep class com.alandaitch.anden.ArrivalWidgetProvider { *; }
+-keep class com.alandaitch.anden.ArrivalWidgetConfigureActivity { *; }
+-dontwarn javax.annotation.**

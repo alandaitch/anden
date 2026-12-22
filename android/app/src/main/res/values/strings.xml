@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Andén</string>
+    <string name="launch_url" translatable="false">https://anden.app/</string>
+    <string name="privacy_url" translatable="false">https://anden.app/privacy.html</string>
+    <string name="provider_authority" translatable="false">com.alandaitch.anden.fileprovider</string>
+    <string name="asset_statements" translatable="false">[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"web","site":"https://anden.app"}}]</string>
+    <string name="widget_name">Andén</string>
+    <string name="widget_description">Próximos arribos de tu parada o estación elegida</string>
+    <string name="widget_edit">Cambiar transporte</string>
+    <string name="widget_refresh">Actualizar arribos</string>
+    <string name="widget_tap_to_configure">Tocá para elegir qué querés ver</string>
+    <string name="widget_choose_transport">Elegí una parada o estación</string>
+    <string name="widget_no_connection">Sin conexión</string>
+    <string name="widget_no_arrivals">Sin arribos disponibles</string>
+    <string name="widget_no_data">Sin datos</string>
+    <string name="widget_last_data">Últimos datos · %1$s</string>
+    <string name="widget_scheduled">Horario programado · %1$s</string>
+    <string name="widget_live">En vivo · %1$s</string>
+    <string name="widget_updated">Actualizado · %1$s</string>
+    <string name="widget_config_title">Configurá tu widget</string>
+    <string name="widget_config_intro">Elegí qué parada o estación querés ver. Podés cambiarla cuando quieras.</string>
+    <string name="widget_config_transport">Transporte</string>
+    <string name="widget_config_station">Estación</string>
+    <string name="widget_config_stop">Parada</string>
+    <string name="widget_config_station_hint">Escribí una estación</string>
+    <string name="widget_config_stop_hint">Escribí una calle o parada</string>
+    <string name="widget_config_loading">Cargando opciones…</string>
+    <string name="widget_config_save">Guardar widget</string>
+    <string name="widget_config_cancel">Cancelar</string>
+    <string name="widget_config_load_error">No pudimos cargar las opciones. Reintentá.</string>
+    <string name="widget_config_choose">Elegí una opción de la lista.</string>
+    <string name="widget_config_train_station">Estación de tren</string>
+    <string name="widget_config_train_hint">Ejemplo: Núñez</string>
+    <string name="widget_config_subway_station">Estación de subte</string>
+    <string name="widget_config_subway_hint">Ejemplo: Congreso de Tucumán</string>
+    <string name="widget_config_search_helper">Buscá por estación o línea.</string>
+    <string name="widget_config_bus_line">Línea y ramal</string>
+    <string name="widget_config_bus_hint">Ejemplo: 60</string>
+    <string name="widget_config_bus_helper">Primero elegí la línea. Después elegí su parada.</string>
+    <string name="widget_config_no_stops">No encontramos paradas para ese ramal.</string>
+    <string name="widget_config_choose_stop">Ahora elegí la parada.</string>
+    <string name="widget_config_ready">Listo para guardar.</string>
+    <string name="widget_config_change_bus">Podés cambiar la línea o la parada.</string>
+    <string name="widget_config_change_station">Podés cambiar la estación.</string>
+    <string-array name="widget_config_modes">
+        <item>Tren</item>
+        <item>Subte</item>
+        <item>Colectivo</item>
+    </string-array>
+</resources>

@@ -1,0 +1,23 @@
+.vercel
+
+# Salida SEO estática. Vercel y CI la regeneran desde catálogos versionados.
+/lineas/
+/tren/
+/subte/
+/estaciones/
+/colectivos/
+/argentina/
+/en/lines/
+/en/train/
+/en/subway/
+/en/stations/
+/en/buses/
+/en/argentina/
+/pt/linhas/
+/pt/trem/
+/pt/metro/
+/pt/estacoes/
+/pt/onibus/
+/pt/argentina/
+/sitemap.xml
+/sitemap-*.xml

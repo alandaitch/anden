@@ -1,14 +1,23 @@
 {
-  "name": "anden-public-docs",
-  "version": "1.0.0",
+  "name": "anden",
   "private": true,
-  "type": "module",
+  "version": "1.0.0",
+  "description": "Andén web: información de transporte AMBA.",
+  "engines": {
+    "node": ">=24"
+  },
   "scripts": {
-    "test": "node scripts/validate-public-surface.mjs"
+    "build": "node web/scripts/refresh-asset-aliases.mjs",
+    "test": "node --test tests/arrival-refresh.test.mjs tests/bus-arrivals-demand.test.mjs tests/transport-data-status.test.mjs tests/transport-destinations.test.mjs tests/transport-mode-filter.test.mjs tests/transport-search-navigation.test.mjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.0.8",
+    "@vercel/blob": "^2.8.0",
+    "@vercel/functions": "^3.9.5",
+    "pdfjs-dist": "^6.2.108"
   },
   "devDependencies": {
-    "ajv": "8.20.0",
-    "ajv-formats": "3.0.1",
-    "yaml": "2.8.1"
+    "yaml": "^2.8.1",
+    "ws": "^8.21.3"
   }
 }

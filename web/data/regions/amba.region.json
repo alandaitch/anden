@@ -1,0 +1,56 @@
+{
+  "$schema": "./schema.v1.json",
+  "schemaVersion": 1,
+  "id": "amba",
+  "status": "published",
+  "updatedAt": "2026-08-29",
+  "country": {
+    "code": "AR",
+    "name": {
+      "es": "Argentina",
+      "en": "Argentina",
+      "pt": "Argentina"
+    },
+    "slug": "argentina"
+  },
+  "name": {
+    "es": "AMBA",
+    "en": "Greater Buenos Aires",
+    "pt": "Grande Buenos Aires"
+  },
+  "slug": {
+    "es": "amba",
+    "en": "greater-buenos-aires",
+    "pt": "grande-buenos-aires"
+  },
+  "sources": [
+    {
+      "name": "Trenes Argentinos",
+      "url": "https://www.argentina.gob.ar/transporte/trenes-argentinos/horarios-tarifas-y-recorridos/areametropolitana"
+    },
+    {
+      "name": "Buenos Aires Ciudad",
+      "url": "https://buenosaires.gob.ar/subte"
+    },
+    {
+      "name": "Cuándo SUBO",
+      "url": "https://www.argentina.gob.ar/sube/cuandosubo"
+    },
+    {
+      "name": "Ferrovías",
+      "url": "https://ferrovias.com.ar/horarios/"
+    },
+    {
+      "name": "Metrovías",
+      "url": "https://metrovias.com.ar/index.php/horarios-del-servicio-linea-urquiza/"
+    }
+  ],
+  "legacySources": {
+    "subway": "https://buenosaires.gob.ar/subte",
+    "buses": "https://www.argentina.gob.ar/sube/cuandosubo"
+  },
+  "adapter": {
+    "type": "legacy-amba",
+    "boundaries": "../amba-boundaries.geojson"
+  }
+}

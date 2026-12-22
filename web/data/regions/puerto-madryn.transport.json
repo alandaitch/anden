@@ -1,0 +1,168 @@
+{
+  "$schema": "./schema.catalog.v1.json",
+  "schemaVersion": 1,
+  "updatedAt": "2026-09-01",
+  "sources": [
+    {
+      "name": "Municipalidad de Puerto Madryn",
+      "url": "https://www.madryn.gob.ar/lineas-de-transporte-urbano/"
+    },
+    {
+      "name": "MadrynBus",
+      "url": "https://madrynbus.com/web/urbano/?conf=ceferino"
+    }
+  ],
+  "cities": [
+    {
+      "id": "puerto-madryn",
+      "name": {
+        "es": "Puerto Madryn",
+        "en": "Puerto Madryn",
+        "pt": "Puerto Madryn"
+      },
+      "slug": {
+        "es": "puerto-madryn",
+        "en": "puerto-madryn",
+        "pt": "puerto-madryn"
+      }
+    }
+  ],
+  "modes": [
+    {
+      "id": "bus",
+      "kind": "bus",
+      "name": {
+        "es": "Colectivo",
+        "en": "Bus",
+        "pt": "Ônibus"
+      },
+      "pluralName": {
+        "es": "Colectivos",
+        "en": "Buses",
+        "pt": "Ônibus"
+      },
+      "slug": {
+        "es": "colectivos",
+        "en": "buses",
+        "pt": "onibus"
+      },
+      "availability": "static",
+      "source": {
+        "name": "Municipalidad de Puerto Madryn y MadrynBus",
+        "url": "https://www.madryn.gob.ar/lineas-de-transporte-urbano/"
+      },
+      "appHref": "/#v=cerca&lat=-42.7692&lng=-65.0385&place=Puerto%20Madryn",
+      "lines": [
+        {
+          "id": "madryn-1",
+          "name": "Línea 1",
+          "shortName": "1",
+          "operator": "Ceferino del Sur",
+          "color": "#273244",
+          "availability": "static",
+          "source": {
+            "name": "Municipalidad de Puerto Madryn y MadrynBus",
+            "url": "https://www.madryn.gob.ar/lineas-de-transporte-urbano/"
+          },
+          "branches": [
+            "IDA: PEDRO DERBES Y FRAGATA HERCULES",
+            "VUELTA: Cabecera Linea 1"
+          ],
+          "appHref": "/#v=cerca&lat=-42.7692&lng=-65.0385&place=Puerto%20Madryn",
+          "indexable": true
+        },
+        {
+          "id": "madryn-2",
+          "name": "Línea 2",
+          "shortName": "2",
+          "operator": "Ceferino del Sur",
+          "color": "#273244",
+          "availability": "static",
+          "source": {
+            "name": "Municipalidad de Puerto Madryn y MadrynBus",
+            "url": "https://www.madryn.gob.ar/lineas-de-transporte-urbano/"
+          },
+          "branches": [
+            "Primer Salida: UNIVERSIDAD MADRYN",
+            "IDA: UNIVERSIDAD MADRYN",
+            "PUJOL: TECKA Y COSTA RICA"
+          ],
+          "appHref": "/#v=cerca&lat=-42.7692&lng=-65.0385&place=Puerto%20Madryn",
+          "indexable": true
+        },
+        {
+          "id": "madryn-3",
+          "name": "Línea 3",
+          "shortName": "3",
+          "operator": "Ceferino del Sur",
+          "color": "#273244",
+          "availability": "static",
+          "source": {
+            "name": "Municipalidad de Puerto Madryn y MadrynBus",
+            "url": "https://www.madryn.gob.ar/lineas-de-transporte-urbano/"
+          },
+          "branches": [
+            "PARQUE PESQ: R.GIMENEZ Y ALBARRACIN",
+            "Bº SAN MIGUEL: EMPRESA"
+          ],
+          "appHref": "/#v=cerca&lat=-42.7692&lng=-65.0385&place=Puerto%20Madryn",
+          "indexable": true
+        },
+        {
+          "id": "madryn-4",
+          "name": "Línea 4",
+          "shortName": "4",
+          "operator": "Ceferino del Sur",
+          "color": "#273244",
+          "availability": "static",
+          "source": {
+            "name": "Municipalidad de Puerto Madryn y MadrynBus",
+            "url": "https://www.madryn.gob.ar/lineas-de-transporte-urbano/"
+          },
+          "branches": [
+            "TER: M.MORENO Y MARZULLO",
+            "Bº PTE.PER: TERMINAL"
+          ],
+          "appHref": "/#v=cerca&lat=-42.7692&lng=-65.0385&place=Puerto%20Madryn",
+          "indexable": true
+        },
+        {
+          "id": "madryn-5",
+          "name": "Línea 5",
+          "shortName": "5",
+          "operator": "Ceferino del Sur",
+          "color": "#273244",
+          "availability": "static",
+          "source": {
+            "name": "Municipalidad de Puerto Madryn y MadrynBus",
+            "url": "https://www.madryn.gob.ar/lineas-de-transporte-urbano/"
+          },
+          "branches": [
+            "Bº PERON: GALES Y SIN NUMERACION",
+            "Bº PUJOL: NECOCHEA Y R.PICCIRILO"
+          ],
+          "appHref": "/#v=cerca&lat=-42.7692&lng=-65.0385&place=Puerto%20Madryn",
+          "indexable": true
+        },
+        {
+          "id": "madryn-6",
+          "name": "Línea 6",
+          "shortName": "6",
+          "operator": "Ceferino del Sur",
+          "color": "#273244",
+          "availability": "static",
+          "source": {
+            "name": "Municipalidad de Puerto Madryn y MadrynBus",
+            "url": "https://www.madryn.gob.ar/lineas-de-transporte-urbano/"
+          },
+          "branches": [
+            "Bº QUINTAS DEL MIRADO: NOTRO Y MICHAI",
+            "T: TERMINAL"
+          ],
+          "appHref": "/#v=cerca&lat=-42.7692&lng=-65.0385&place=Puerto%20Madryn",
+          "indexable": true
+        }
+      ]
+    }
+  ]
+}

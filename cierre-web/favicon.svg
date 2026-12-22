@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Andén</title>
+  <desc id="desc">Monograma A dentro de una D, inspirado en señalética ferroviaria.</desc>
+  <rect width="64" height="64" rx="14" fill="#242C4F"/>
+  <path d="M15 15h18c12 0 20 6.6 20 17s-8 17-20 17H15" fill="none" stroke="#F8F9FB" stroke-width="6" stroke-linecap="round"/>
+  <path d="M21 44 32 20l11 24M25.4 35h13.2" fill="none" stroke="#27C499" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

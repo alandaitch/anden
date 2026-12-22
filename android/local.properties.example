@@ -1,0 +1,5 @@
+# Copiá este archivo a local.properties (NO se commitea) y completá:
+sdk.dir=/Users/TU_USUARIO/Library/Android/sdk
+
+# La firma nunca se guarda en local.properties.
+# Usá variables de entorno según android/play/signing.md.
